@@ -52,6 +52,8 @@ Monitor your [OpenRouter](https://openrouter.ai) balance and usage in Home Assis
 
 환율 변환 활성 시 각 센서의 통화 변환 버전이 추가로 생성됩니다.
 
+OpenRouter에서 삭제한 Key의 디바이스는 HA 재시작 또는 통합 구성요소 **다시 불러오기** 시 자동으로 정리됩니다.
+
 ---
 
 ## 요구 사항

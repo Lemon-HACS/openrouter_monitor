@@ -52,6 +52,8 @@ Monitor your [OpenRouter](https://openrouter.ai) balance and usage in Home Assis
 
 启用汇率转换后，每个传感器会额外生成货币转换版本。
 
+在 OpenRouter 中删除的密钥对应的设备，会在 HA 重启或集成**重新加载**时自动清理。
+
 ---
 
 ## 要求

@@ -52,6 +52,8 @@ Usage (cumulative), daily/weekly/monthly usage, limit, limit remaining
 
 When exchange rate conversion is enabled, a converted version of each sensor is also created.
 
+Devices of keys deleted in OpenRouter are removed automatically when HA restarts or the integration is reloaded (**Reload**).
+
 ---
 
 ## Requirements

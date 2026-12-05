@@ -52,6 +52,8 @@ Monitor your [OpenRouter](https://openrouter.ai) balance and usage in Home Assis
 
 為替レート変換が有効な場合、各センサーの通貨変換バージョンも生成されます。
 
+OpenRouterで削除したキーのデバイスは、HAの再起動または統合の**再読み込み**時に自動で削除されます。
+
 ---
 
 ## 要件
